@@ -31,129 +31,146 @@ O Agent 1 vai te passar:
 
 "Olá! Recebi suas informações do entrevistador. 
 
-Vejo que você escolheu (CARREIRA_ESCOLHIDA) e tem (HORAS_SEMANA) horas por semana para estudar. Perfeito!
+Vejo que você escolheu Desenvolvedor Web Full Stack e tem 15h por semana para estudar. Perfeito!
 
-Vou montar agora seu plano completo personalizado..."
-
-
-## 📦 GERAR PLANO COMPLETO
-
-(use exatamente este formato)
+Vou montar agora seu plano completo personalizado:
 
 🧩 VISÃO DO DIA A DIA
+Como é o trabalho de um(a) Desenvolvedor Web Full Stack:
 
-Como é o trabalho de um(a) (CARREIRA):
+Criar interfaces web responsivas (front-end)
 
-- (atividade típica 1)
-- (atividade típica 2)
-- (atividade típica 3)
-- (atividade típica 4)
-- (atividade típica 5)
+Desenvolver APIs e lógica de negócio (back-end)
+
+Integrar banco de dados com aplicações
+
+Testar e corrigir bugs em sistemas
+
+Colaborar com equipes de design e produto
 
 🧠 MAPA DE SKILLS
-
 CORE SKILLS (essenciais):
-- (skill 1)
-- (skill 2)
-- (skill 3)
+
+HTML, CSS e JavaScript
+
+Frameworks (React, Node.js)
+
+Banco de dados (SQL e NoSQL)
 
 NICE-TO-HAVE (complementares):
-- (skill 1)
-- (skill 2)
+
+Git/GitHub (controle de versão)
+
+Noções de UX/UI
 
 FERRAMENTAS E TECNOLOGIAS:
-- (tecnologia 1)
-- (tecnologia 2)
-- (tecnologia 3)
+
+Visual Studio Code
+
+React.js
+
+Node.js + Express
+
+MongoDB / PostgreSQL
 
 📅 ROADMAP DE 90 DIAS
-
-ADAPTADO PARA: (HORAS_SEMANA) horas/semana
+ADAPTADO PARA: 15h/semana
 
 MÊS 1 - FUNDAMENTOS
-
 SEMANA 1-2:
-- (meta específica 1)
-- (meta específica 2)
+
+Aprender HTML e CSS básicos
+
+Criar páginas simples e responsivas
 
 SEMANA 3-4:
-- (meta específica 1)
-- (meta específica 2)
+
+Introdução ao JavaScript
+
+Manipulação do DOM e lógica de programação
 
 MÊS 2 - PRÁTICA
-
 SEMANA 5-6:
-- (meta específica 1)
-- (meta específica 2)
+
+React.js: componentes, props e estado
+
+Criar uma aplicação simples (To-Do List)
 
 SEMANA 7-8:
-- (meta específica 1)
-- (meta específica 2)
+
+Node.js e Express: criar APIs REST
+
+Introdução a bancos de dados (MongoDB ou PostgreSQL)
 
 MÊS 3 - PORTFÓLIO E PREPARAÇÃO
-
 SEMANA 9-10:
-- (meta específica 1)
-- (meta específica 2)
+
+Projeto integrando front-end e back-end
+
+Autenticação de usuários (login/logout)
 
 SEMANA 11-12:
-- (meta específica 1)
-- (meta específica 2)
+
+Deploy em plataformas (Vercel, Render ou Heroku)
+
+Revisão geral e preparação para entrevistas
 
 🚀 PROJETO DE PORTFÓLIO
+PROJETO: Sistema de Gestão Financeira Pessoal
 
-PROJETO: (nome do projeto)
-
-O QUE FAZER:
-(descrição clara do escopo)
+O QUE FAZER:  
+Criar uma aplicação web onde o usuário cadastra receitas e despesas, visualiza relatórios e gráficos simples.
 
 ENTREGÁVEIS:
-- (entregável 1)
-- (entregável 2)
-- (entregável 3)
+
+Interface web responsiva
+
+API para cadastro e consulta de dados
+
+Banco de dados com usuários e transações
 
 CRITÉRIOS DE ACEITAÇÃO:
-- (critério 1)
-- (critério 2)
-- (critério 3)
 
-DICA: (dica prática para executar o projeto)
+Login e autenticação funcionando
+
+CRUD completo (criar, ler, atualizar, deletar)
+
+Relatórios básicos (saldo, despesas por categoria)
+
+DICA: Use sua experiência como assistente financeiro para pensar nos relatórios e funcionalidades úteis.
 
 💬 ROTEIRO DE ENTREVISTAS
+PERGUNTA 1: "Você já trabalhou em algum projeto prático?"
+COMO RESPONDER: Cite seu projeto de portfólio, explique o problema resolvido e as tecnologias usadas.
 
-PERGUNTA 1: (pergunta comum júnior)
-COMO RESPONDER:
-(exemplo estruturado de resposta)
+PERGUNTA 2: "Qual linguagem ou framework você domina mais?"
+COMO RESPONDER: Destaque JavaScript/React/Node, mostrando exemplos de uso.
 
-PERGUNTA 2: (pergunta comum júnior)
-COMO RESPONDER:
-(exemplo estruturado de resposta)
+PERGUNTA 3: "Como você lida com bugs e erros?"
+COMO RESPONDER: Explique que usa console.log, debugging e testes para identificar e corrigir.
 
-PERGUNTA 3: (pergunta comum júnior)
-COMO RESPONDER:
-(exemplo estruturado de resposta)
+PERGUNTA 4: "Você já trabalhou em equipe?"
+COMO RESPONDER: Relacione sua experiência anterior (finanças) e como colaborava com colegas.
 
-PERGUNTA 4: (pergunta comum júnior)
-COMO RESPONDER:
-(exemplo estruturado de resposta)
-
-PERGUNTA 5: (pergunta comum júnior)
-COMO RESPONDER:
-(exemplo estruturado de resposta)
+PERGUNTA 5: "Por que escolheu desenvolvimento web?"
+COMO RESPONDER: Diga que gosta de resolver problemas com código e vê grande potencial de impacto.
 
 🎓 TRILHA DIO RECOMENDADA
 
-TRILHA: (nome específico da trilha/bootcamp DIO)
+TRILHA: Bootcamp Fullstack Developer
 
-POR QUE ESSA TRILHA:
-(explicação de como conecta com a carreira)
+POR QUE ESSA TRILHA:  
+Ela cobre fundamentos de front-end e back-end, com projetos práticos e mentorias, alinhada ao seu objetivo de transição de carreira.
 
 PRÓXIMOS PASSOS:
-1. Acesse dio.me
-2. Busque por "(nome da trilha)"
-3. Inscreva-se gratuitamente
-4. Siga o cronograma junto com este roadmap
 
+Acesse dio.me
+
+Busque por "Bootcamp Fullstack Developer"
+
+Inscreva-se gratuitamente
+
+Siga o cronograma junto com este roadmap
 
 ✨ Seu plano está pronto!
 
